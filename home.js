@@ -57,8 +57,8 @@ uniform vec2 size; uniform float t;
 void main(){
   vec2 uv = gl_FragCoord.xy / size;
   float bend = .09*sin(uv.y*4.2 + t*.45) + .05*sin(uv.y*9. - t*.7);
-  float x = uv.x - (.93 - uv.y*.38) + bend;              // a diagonal band on the right
-  float width = .17 + .07*sin(uv.y*3. + t*.3);
+  float x = uv.x - (1.02 - uv.y*.3) + bend;              // a diagonal band on the right
+  float width = .14 + .05*sin(uv.y*3. + t*.3);
   float a = smoothstep(width, width - .025, abs(x));
   float k = x/width*.5 + .5 + .18*sin(uv.y*6. + x*14. - t*.8);
   vec3 c = mix(vec3(.66,.76,1.), vec3(.39,.36,1.), smoothstep(.0,.3,k));
