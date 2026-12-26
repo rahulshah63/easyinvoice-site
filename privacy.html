@@ -7,30 +7,36 @@
 <meta name="description" content="What EasyInvoice stores and what leaves your phone.">
 <link rel="icon" href="icon.png">
 <style>
-:root{--bg:#1a1615;--card:#252023;--line:#37302f;--text:#f7f4f5;--dim:#a39b9e;--accent:#8b4fe0}
+:root{--bg:#f5f7fd;--card:#fff;--line:#e2e7f4;--text:#0e1320;--dim:#566079;--accent:#3b62e0;--soft:#e9eeff;--gold:#ffb547}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 system-ui,-apple-system,"Noto Sans Devanagari",sans-serif}
-main,header,footer{max-width:860px;margin:auto;padding:20px}
-header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+main,header,footer{max-width:1080px;margin:auto;padding:20px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px}
 .brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--text);text-decoration:none}.brand img{width:40px;height:40px;border-radius:10px}
-a{color:#b88cf5}.hero{text-align:center;padding:40px 0}.hero img{width:128px;height:128px;border-radius:30px}
-h1{font-size:clamp(30px,6vw,46px);line-height:1.2;margin:20px 0 12px}h2{margin-top:32px}
-.dim{color:var(--dim)}.pill{display:inline-block;margin-top:12px;padding:8px 18px;border-radius:99px;background:var(--accent);font-weight:700}
-.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}.card h3{margin:0 0 6px}.card p{margin:0}
-footer{border-top:1px solid var(--line);color:var(--dim);font-size:15px}
+a{color:var(--accent)}.hero{text-align:center;padding:36px 0 28px}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.2;margin:0 0 12px}h2{margin-top:44px}
+.dim{color:var(--dim)}.hero p{max-width:640px;margin:0 auto}.pill{display:inline-block;margin-top:18px;padding:8px 18px;border-radius:99px;background:var(--gold);font-weight:700}
+.grid{display:grid;gap:16px;margin-top:16px}.three{grid-template-columns:repeat(3,1fr)}.four{grid-template-columns:repeat(4,1fr)}
+@media(max-width:900px){.three{grid-template-columns:1fr}.four{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:540px){.four{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 8px 24px rgba(30,50,110,.06)}
+.card h3{margin:12px 0 6px;font-size:19px;line-height:1.35}.card p{margin:0;color:var(--dim);font-size:16px}
+.icon{display:grid;place-items:center;width:48px;height:48px;border-radius:14px;background:var(--soft);font-size:24px}
+.star{background:linear-gradient(150deg,#4f7cff,#2f4fb0);border:0;color:#fff}.star p{color:#e4eaff}.star .icon{background:#fff}
+.badge{float:right;background:var(--gold);color:var(--text);font-size:12px;font-weight:800;letter-spacing:.04em;padding:4px 10px;border-radius:99px}
+footer{border-top:1px solid var(--line);color:var(--dim);font-size:15px;margin-top:32px}
 </style>
 </head>
 <body>
 <header><a class="brand" href="./"><img src="icon.png" alt="">EasyInvoice</a><a href="privacy.html">Privacy</a></header>
 <main>
 <h1>EasyInvoice privacy policy</h1>
-<p><em class="dim">Last updated 24 December 2026.</em></p>
+<p><em class="dim">Last updated 26 December 2026.</em></p>
 <p>EasyInvoice is a billing app for small shops. It has no accounts, no ads and no server of ours.</p>
 <h2>What stays on your phone</h2>
 <p>Items, prices, stock, bills, customers, credit, expenses, your shop details and payment QR are stored on your phone. We never receive them.</p>
-<ul><li><strong>Microphone:</strong> your speech is turned into text on the phone. Recordings are not sent anywhere.</li><li><strong>Camera and photos:</strong> used to read a price list or your payment QR, on the phone.</li></ul>
+<ul><li><strong>Microphone:</strong> your speech is turned into text on the phone, unless you turn on online mode (below).</li><li><strong>Camera and photos:</strong> used to read a price list, a supplier’s bill, a barcode or your payment QR, on the phone.</li></ul>
 <h2>When something leaves your phone</h2>
-<ul><li><strong>Speech model download:</strong> the app downloads it from Hugging Face, which sees your IP address as any website does.</li><li><strong>Reading photos:</strong> text is read on the phone by Google's ML Kit, which may send Google technical information about the device and how the feature performs.</li><li><strong>Phone backups:</strong> if your phone's cloud backup is on, app data may be included in it.</li><li><strong>When you choose to share:</strong> invoices, exports, backups and the item-name question for ChatGPT go only where you send them. The ChatGPT question contains item names only. A backup file is not encrypted.</li></ul>
+<ul><li><strong>Online mode (optional):</strong> it is off until you save your own OpenAI API key. Then, when there is internet, each voice recording and your item names are sent to OpenAI under your account and its terms. The key is kept in the phone’s secure storage and is not part of backups. Remove the key to turn it off.</li><li><strong>Speech model download:</strong> the app downloads it from Hugging Face, which sees your IP address as any website does.</li><li><strong>Reading photos:</strong> text is read on the phone by Google's ML Kit, which may send Google technical information about the device and how the feature performs.</li><li><strong>Phone backups:</strong> if your phone's cloud backup is on, app data may be included in it.</li><li><strong>When you choose to share:</strong> invoices, exports, backups and the item-name question for ChatGPT go only where you send them. The ChatGPT question contains item names only. A backup file is not encrypted.</li></ul>
 <h2>Deleting your data</h2>
 <p>Uninstalling the app removes its data from the phone. Copies you shared or backed up remain where you put them.</p>
 <h2>Contact</h2>

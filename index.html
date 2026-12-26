@@ -7,40 +7,51 @@
 <meta name="description" content="Make shop bills by speaking Nepali or English. Works offline.">
 <link rel="icon" href="icon.png">
 <style>
-:root{--bg:#1a1615;--card:#252023;--line:#37302f;--text:#f7f4f5;--dim:#a39b9e;--accent:#8b4fe0}
+:root{--bg:#f5f7fd;--card:#fff;--line:#e2e7f4;--text:#0e1320;--dim:#566079;--accent:#3b62e0;--soft:#e9eeff;--gold:#ffb547}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 system-ui,-apple-system,"Noto Sans Devanagari",sans-serif}
-main,header,footer{max-width:860px;margin:auto;padding:20px}
-header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+main,header,footer{max-width:1080px;margin:auto;padding:20px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px}
 .brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--text);text-decoration:none}.brand img{width:40px;height:40px;border-radius:10px}
-a{color:#b88cf5}.hero{text-align:center;padding:40px 0}.hero img{width:128px;height:128px;border-radius:30px}
-h1{font-size:clamp(30px,6vw,46px);line-height:1.2;margin:20px 0 12px}h2{margin-top:32px}
-.dim{color:var(--dim)}.pill{display:inline-block;margin-top:12px;padding:8px 18px;border-radius:99px;background:var(--accent);font-weight:700}
-.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}.card h3{margin:0 0 6px}.card p{margin:0}
-footer{border-top:1px solid var(--line);color:var(--dim);font-size:15px}
+a{color:var(--accent)}.hero{text-align:center;padding:36px 0 28px}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.2;margin:0 0 12px}h2{margin-top:44px}
+.dim{color:var(--dim)}.hero p{max-width:640px;margin:0 auto}.pill{display:inline-block;margin-top:18px;padding:8px 18px;border-radius:99px;background:var(--gold);font-weight:700}
+.grid{display:grid;gap:16px;margin-top:16px}.three{grid-template-columns:repeat(3,1fr)}.four{grid-template-columns:repeat(4,1fr)}
+@media(max-width:900px){.three{grid-template-columns:1fr}.four{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:540px){.four{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 8px 24px rgba(30,50,110,.06)}
+.card h3{margin:12px 0 6px;font-size:19px;line-height:1.35}.card p{margin:0;color:var(--dim);font-size:16px}
+.icon{display:grid;place-items:center;width:48px;height:48px;border-radius:14px;background:var(--soft);font-size:24px}
+.star{background:linear-gradient(150deg,#4f7cff,#2f4fb0);border:0;color:#fff}.star p{color:#e4eaff}.star .icon{background:#fff}
+.badge{float:right;background:var(--gold);color:var(--text);font-size:12px;font-weight:800;letter-spacing:.04em;padding:4px 10px;border-radius:99px}
+footer{border-top:1px solid var(--line);color:var(--dim);font-size:15px;margin-top:32px}
 </style>
 </head>
 <body>
 <header><a class="brand" href="./"><img src="icon.png" alt="">EasyInvoice</a><a href="privacy.html">Privacy</a></header>
 <main>
 <section class="hero">
-<img src="icon.png" alt="EasyInvoice app icon">
 <h1>Speak your bill.<br>नेपालीमा पनि।</h1>
 <p class="dim">EasyInvoice is a billing app for small shops. Download the speech model once, then billing works without internet.</p>
 <span class="pill">Coming soon to Android</span>
 </section>
-<h2>What it does</h2>
-<div class="grid">
-<div class="card"><h3>Say the bill</h3><p class="dim">Speak in Nepali, English or a mix. Check it, then save.</p></div>
-<div class="card"><h3>Add items your way</h3><p class="dim">By voice, from a photo of your price list, or by typing.</p></div>
-<div class="card"><h3>Stock and purchases</h3><p class="dim">See what is running low and record what you buy.</p></div>
-<div class="card"><h3>Credit and expenses</h3><p class="dim">Keep track of who owes you and what you spend.</p></div>
-<div class="card"><h3>Reports</h3><p class="dim">Sales by day, week, month and year.</p></div>
-<div class="card"><h3>Invoices</h3><p class="dim">Share a bill with your own payment QR.</p></div>
+<div class="grid three">
+<div class="card star"><span class="badge">SIGNATURE FEATURE</span><span class="icon" aria-hidden="true">🎙️</span><h3>Make bills by speaking</h3><p>Say it in Nepali, English or a mix. Your items are picked out, you check them, and save.</p></div>
+<div class="card"><span class="icon" aria-hidden="true">📋</span><h3>Add items from a price list</h3><p>Take a photo of your price list, or add items by voice or typing.</p></div>
+<div class="card"><span class="icon" aria-hidden="true">🧾</span><h3>Record purchases from a bill</h3><p>Photograph a supplier’s bill, check the quantities and rates, and your stock goes up.</p></div>
+</div><div class="grid four">
+<div class="card"><span class="icon" aria-hidden="true">🖨️</span><h3>Invoices to share or print</h3><p>Add your own payment QR. Share a PDF, or print from your phone.</p></div>
+<div class="card"><span class="icon" aria-hidden="true">📦</span><h3>Stock</h3><p>See what you have and what is running low.</p></div>
+<div class="card"><span class="icon" aria-hidden="true">🔎</span><h3>Barcode scanning</h3><p>Scan a packet to put it on the bill.</p></div>
+<div class="card"><span class="icon" aria-hidden="true">🚚</span><h3>Purchases</h3><p>Record what you buy and what it cost.</p></div>
+</div><div class="grid four">
+<div class="card"><span class="icon" aria-hidden="true">📊</span><h3>Reports</h3><p>Sales and profit by day, week, month and year.</p></div>
+<div class="card"><span class="icon" aria-hidden="true">💳</span><h3>Credit and reminders</h3><p>See who owes you, and send a reminder through your messaging app.</p></div>
+<div class="card"><span class="icon" aria-hidden="true">📤</span><h3>Share your price list</h3><p>Send your prices to customers as a message.</p></div>
+<div class="card"><span class="icon" aria-hidden="true">📴</span><h3>Offline, with an online option</h3><p>Works on the phone. If you like, add your own OpenAI key to hear bills online, with a monthly limit.</p></div>
 </div>
 <h2>Your data stays with you</h2>
 <p>Items, bills and customers are stored on your phone. No account is needed. <a href="privacy.html">Read the privacy policy</a>.</p>
-<p class="dim">The app can mishear, so check each bill before saving it.</p>
+<p class="dim">The app can mishear or misread, so check each bill before saving it.</p>
 </main>
 <footer><a href="privacy.html">Privacy policy</a> · <a href="https://github.com/rahulshah63/easyinvoice-site/issues">Contact and support</a></footer>
 </body>
