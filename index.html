@@ -29,13 +29,14 @@ header{position:sticky;top:12px;z-index:20;margin-top:12px;padding:0 16px}
 .menu .panel a{display:flex;justify-content:space-between;padding:13px 16px;border-radius:16px;color:var(--ink);font-size:18px;font-weight:500}.menu .panel a:hover{background:var(--soft);color:var(--brand)}.menu .panel a:after{content:"→";opacity:.4}
 @keyframes drop{from{opacity:0;transform:translateY(-10px) scale(.96)}}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:99px;background:#533afd;color:#fff;font-weight:600;font-size:15px;border:1px solid #533afd;white-space:nowrap}.btn i{font-style:normal;transition:transform .15s}.btn:hover i{transform:translateX(3px)}.btn.ghost{background:var(--pill);color:var(--brand);border-color:var(--line)}
-footer{padding:28px 12px 12px}.slab{background:#0b0b12;color:#b4b4c4;border-radius:36px;padding:64px 32px 48px}
-.slab .cols{max-width:1112px;margin:auto;display:grid;grid-template-columns:.8fr 1.2fr 1.6fr;gap:40px}.slab h4{margin:0 0 16px;color:#fff;font-size:13px;letter-spacing:.14em;text-transform:uppercase}.slab a{color:#b4b4c4}.slab a:hover{color:#fff}.slab ul{list-style:none;margin:0;padding:0}.slab li{margin:0 0 12px}
-.word{font-size:clamp(48px,6.4vw,84px);font-weight:700;letter-spacing:-.055em;line-height:1;background:linear-gradient(180deg,#a7a2ff,#533afd);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:10px}
-.mark{max-width:1112px;margin:48px auto 0;display:flex;align-items:center;gap:24px}.mark .glyph{width:clamp(72px,11vw,140px);flex:none}.mark b{display:block;color:#8f89ff;font-size:clamp(34px,6vw,76px);letter-spacing:-.04em;line-height:1}.mark span{display:inline-block;margin-top:10px;background:#635bff;color:#0b0b12;padding:3px 10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:clamp(11px,1.6vw,18px)}
+footer{padding:28px 12px 12px}.slab{background:#0b0b12;color:#b4b4c4;border-radius:28px;padding:52px 32px 24px;font-size:15px}
+.slab .cols{max-width:1112px;margin:auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:48px}.slab h4{margin:0 0 16px;color:#fff;font-size:12px;letter-spacing:.14em;text-transform:uppercase}.slab a{color:#b4b4c4}.slab a:hover{color:#fff}.slab ul{list-style:none;margin:0;padding:0}.slab li{margin:0 0 12px}
+.slab .two{columns:2}.reach li{display:flex;align-items:center;gap:10px}.reach svg{width:18px;height:18px;flex:none;fill:none;stroke:#8f89ff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.reach a{overflow-wrap:anywhere}
+.mark{display:flex;align-items:center;gap:12px}.mark .glyph{width:44px;height:44px;flex:none}.mark b{color:#fff;font-size:24px;letter-spacing:-.03em}.slab p{max-width:320px;margin:14px 0 0}
+.fine{max-width:1112px;margin:36px auto 0;border-top:1px solid #222230;padding-top:18px;font-size:13px;color:#77778a}
 @media(prefers-reduced-motion:reduce){.glyph *,.name-word i{animation:none!important}}
 main.doc{max-width:760px;margin:auto;padding:56px 24px 80px}main.doc h1{font-weight:300;font-size:42px;letter-spacing:-.025em;line-height:1.15}.dim{color:var(--dim)}
-@media(max-width:860px){.wrap{padding:0 20px}.slab{border-radius:26px;padding:44px 22px 32px}.slab .cols{grid-template-columns:1fr}.mark{gap:14px}}
+@media(max-width:860px){.wrap{padding:0 20px}.slab{border-radius:22px;padding:40px 22px 22px}.slab .cols{grid-template-columns:1fr;gap:32px}}
 </style>
 <style>
 .hero{position:relative;margin-top:-80px;padding:150px 0 0;overflow:hidden;border-bottom:1px solid var(--line)}
@@ -91,15 +92,31 @@ h2{font-size:clamp(26px,3vw,36px);font-weight:300;letter-spacing:-.022em;line-he
 .name{display:flex;justify-content:space-between}.name span:last-child{color:var(--dim)}
 .bars{display:flex;align-items:flex-end;gap:7px;height:100%}.bars i{flex:1;background:#635bff;border-radius:4px 4px 0 0;height:var(--h);transition:height .9s cubic-bezier(.2,.8,.2,1)}
 .msg{display:inline-block;background:#635bff;color:#fff;border-radius:14px 14px 4px 14px;padding:10px 14px;margin-top:14px}
-.js .tile:not(.live) .meter i{width:0}.paper{background:#fff;color:#1a1a1f;border-radius:6px;padding:8px 12px;box-shadow:0 8px 20px -10px rgba(0,0,0,.4);font-size:12px;position:relative;overflow:hidden}.paper .kv{border-color:#ddd;padding:4px 0}
+.paper{background:#fff;color:#1a1a1f;border-radius:6px;padding:8px 12px;box-shadow:0 8px 20px -10px rgba(0,0,0,.4);font-size:12px;position:relative;overflow:hidden}.paper .kv{border-color:#ddd;padding:4px 0}
 .added{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}.added span{background:rgba(14,159,110,.15);color:#0e9f6e;border-radius:99px;padding:5px 10px;font-weight:600}
 .chart{display:block;width:100%;height:100px}.chart rect{fill:#635bff;opacity:.28;transform-origin:bottom;transform-box:fill-box}.chart polyline{fill:none;stroke:#635bff;stroke-width:3;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:600}
 .days{display:flex;justify-content:space-between;color:var(--dim);font-size:11px}.sum{display:block;font-size:24px;font-weight:500;margin-bottom:6px}
 .live .chart rect{animation:grow .7s calc(var(--i)*.1s) cubic-bezier(.2,.8,.2,1) both}.live .chart polyline{animation:line 1.4s .5s ease both}
 @keyframes grow{from{transform:scaleY(0)}}@keyframes line{from{stroke-dashoffset:600}}
+.move{display:table;margin:0 auto 10px;border-radius:99px;padding:5px 12px;font-size:12px;font-weight:600;background:var(--bg);border:1px solid var(--line)}
+.move.sale{background:#635bff;border-color:#635bff;color:#fff;animation:drop .5s cubic-bezier(.3,1.7,.5,1)}.move.buy{background:#0e7c55;border-color:#0e7c55;color:#fff;animation:drop .5s cubic-bezier(.3,1.7,.5,1)}
+@keyframes drop{from{opacity:0;transform:translateY(-14px) scale(.7)}}
+.shelves{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.shelf{position:relative;display:flex;flex-direction:column;align-items:center;border:1px solid var(--line);border-radius:12px;background:var(--bg);padding:6px 4px 4px;transition:border-color .3s,background .3s}
+.units{display:grid;grid-template-columns:repeat(4,22px);grid-template-rows:repeat(3,24px);gap:3px 2px;direction:ltr;transform:scaleY(-1);border-top:3px solid var(--line);padding-top:3px}
+.unit{width:22px;height:24px;transform:scaleY(-1);fill:#d9a066;transition:opacity .45s,transform .55s cubic-bezier(.3,1.6,.5,1);transition-delay:calc(var(--i)*.07s)}.sugar .unit{fill:#8f89ff}.oil .unit{fill:#eab308}
+.unit.out{opacity:0;transform:scaleY(-1) translateY(-44px) rotate(18deg) scale(.6)}
+.shelf span{font-size:11.5px;color:var(--dim);margin-top:4px}.shelf b{font-size:22px;font-weight:600;line-height:1.15;font-variant-numeric:tabular-nums}
+.shelf em{position:absolute;top:30px;left:0;right:0;text-align:center;font-style:normal;font-weight:700;font-size:26px;pointer-events:none;opacity:0}
+.shelf em.sale{color:#e5484d;animation:float 1.3s ease-out}.shelf em.buy{color:#0e7c55;animation:float 1.3s ease-out}@keyframes float{0%{opacity:0;transform:translateY(16px)}25%{opacity:1}100%{opacity:0;transform:translateY(-30px)}}
+.shelf.low{border-color:#f08c3a;background:rgba(240,140,58,.1);animation:shake .5s ease}@keyframes shake{25%{transform:translateX(-4px)}60%{transform:translateX(4px)}}.shelf.low span,.shelf.low b{color:#c2560c}
+.credit{height:100%;position:relative}.credit>*{position:absolute;inset:0}
+.who{display:flex;flex-direction:column;justify-content:center;gap:8px;opacity:0;transition:opacity .4s,transform .4s}
+.who p{display:flex;align-items:center;gap:10px;margin:0;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:8px 10px;transition:.3s}.who i{width:28px;height:28px;border-radius:50%;background:#635bff;color:#fff;font-style:normal;font-weight:700;display:grid;place-items:center}.who b{margin-left:auto;font-weight:600}
+.listing .who{opacity:1}.listing .who p{animation:pop .5s calc(var(--i)*.35s) cubic-bezier(.3,1.6,.5,1) both}.who p.pick{border-color:#635bff;transform:scale(1.05);box-shadow:0 8px 20px -10px rgba(99,91,255,.7)}
+.listing .due,.credit:not(.owing) .due{opacity:0}.owing .due>*{animation:pop .6s calc(var(--i)*.3s) cubic-bezier(.3,1.6,.5,1) both}
 .due{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}.due span{color:var(--dim)}.due b{font-size:40px;font-weight:500;color:var(--brand);letter-spacing:-.02em}.due em{font-style:normal;font-size:18px}
-.live .due>*{animation:pop .6s calc(var(--i)*.35s) cubic-bezier(.3,1.6,.5,1) both}
-.js .tile:not(.live) .chart,.js .tile:not(.live) .due{opacity:0}
+.js .tile:not(.live) .chart{opacity:0}
 .faq{display:grid;grid-template-columns:1fr 1.3fr;gap:48px}details.q{border-top:1px solid var(--line);overflow:hidden}.q summary{cursor:pointer;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:22px 0}.q summary::-webkit-details-marker{display:none}.q summary:after{content:"+";color:var(--brand);font-size:22px;line-height:1;transition:transform .35s cubic-bezier(.2,.8,.2,1)}.q.open summary:after{transform:rotate(45deg)}.q p{color:var(--dim);margin:0;padding:0 0 22px}
 .js .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s cubic-bezier(.2,.8,.2,1)}.js .reveal.seen{opacity:1;transform:none}.js .tile.reveal.seen:hover{transform:translateY(-3px)}
 @media(max-width:860px){#wave{opacity:.28}.demo,.flow,.faq,.talk{grid-template-columns:1fr}.phone{width:300px;justify-self:center}.receipt{display:none}.tile,.tile.w{grid-column:span 6}section{padding:72px 0}.talk{padding:22px}}
@@ -140,10 +157,10 @@ h2{font-size:clamp(26px,3vw,36px);font-weight:300;letter-spacing:-.022em;line-he
 <h2 class="reveal"><b>One phone runs the counter.</b> <span>No computer and no account. After the speech model downloads once, billing works without internet.</span></h2>
 <div class="grid">
 <article class="tile reveal w"><h3>Your price list becomes your items</h3><p>Photograph it, say it or type it.</p><div class="art"><div class="sheet"><div class="scan"></div><div class="kv"><span>Rice, 1 kg</span><span>150</span></div><div class="kv"><span>Sugar, 1 kg</span><span>110</span></div><div class="kv"><span>Mustard oil, 1 L</span><span>310</span></div><div class="kv"><span>Noodles, packet</span><span>25</span></div></div></div></article>
-<article class="tile reveal w"><h3>Stock that keeps count</h3><p>Every bill and purchase updates it.</p><div class="art"><div class="sheet"><div class="name"><span>Rice</span><span>80 kg</span></div><div class="meter"><i style="--w:82%"></i></div><div class="name"><span>Sugar</span><span>34 kg</span></div><div class="meter"><i style="--w:48%"></i></div><div class="name"><span>Mustard oil</span><span>4 L</span></div><div class="meter low"><i style="--w:12%"></i></div></div></div></article>
+<article class="tile reveal w"><h3>Stock that keeps count</h3><p>Every bill and purchase updates it.</p><div class="art"><div class="sheet"><div class="stock"><div class="move">Every sale counts down</div><div class="shelves"><div class="shelf rice"><div class="units"><svg class="unit" style="--i:0" viewBox="0 0 24 24"><path d="M8 3h8l-2 4c4 2 7 6 7 11 0 3-2 4-4 4H7c-2 0-4-1-4-4 0-5 3-9 7-11Z"/></svg><svg class="unit" style="--i:1" viewBox="0 0 24 24"><path d="M8 3h8l-2 4c4 2 7 6 7 11 0 3-2 4-4 4H7c-2 0-4-1-4-4 0-5 3-9 7-11Z"/></svg><svg class="unit" style="--i:2" viewBox="0 0 24 24"><path d="M8 3h8l-2 4c4 2 7 6 7 11 0 3-2 4-4 4H7c-2 0-4-1-4-4 0-5 3-9 7-11Z"/></svg><svg class="unit" style="--i:3" viewBox="0 0 24 24"><path d="M8 3h8l-2 4c4 2 7 6 7 11 0 3-2 4-4 4H7c-2 0-4-1-4-4 0-5 3-9 7-11Z"/></svg><svg class="unit" style="--i:0" viewBox="0 0 24 24"><path d="M8 3h8l-2 4c4 2 7 6 7 11 0 3-2 4-4 4H7c-2 0-4-1-4-4 0-5 3-9 7-11Z"/></svg><svg class="unit" style="--i:1" viewBox="0 0 24 24"><path d="M8 3h8l-2 4c4 2 7 6 7 11 0 3-2 4-4 4H7c-2 0-4-1-4-4 0-5 3-9 7-11Z"/></svg><svg class="unit" style="--i:2" viewBox="0 0 24 24"><path d="M8 3h8l-2 4c4 2 7 6 7 11 0 3-2 4-4 4H7c-2 0-4-1-4-4 0-5 3-9 7-11Z"/></svg><svg class="unit" style="--i:3" viewBox="0 0 24 24"><path d="M8 3h8l-2 4c4 2 7 6 7 11 0 3-2 4-4 4H7c-2 0-4-1-4-4 0-5 3-9 7-11Z"/></svg><svg class="unit" style="--i:0" viewBox="0 0 24 24"><path d="M8 3h8l-2 4c4 2 7 6 7 11 0 3-2 4-4 4H7c-2 0-4-1-4-4 0-5 3-9 7-11Z"/></svg><svg class="unit" style="--i:1" viewBox="0 0 24 24"><path d="M8 3h8l-2 4c4 2 7 6 7 11 0 3-2 4-4 4H7c-2 0-4-1-4-4 0-5 3-9 7-11Z"/></svg><svg class="unit out" style="--i:2" viewBox="0 0 24 24"><path d="M8 3h8l-2 4c4 2 7 6 7 11 0 3-2 4-4 4H7c-2 0-4-1-4-4 0-5 3-9 7-11Z"/></svg><svg class="unit out" style="--i:3" viewBox="0 0 24 24"><path d="M8 3h8l-2 4c4 2 7 6 7 11 0 3-2 4-4 4H7c-2 0-4-1-4-4 0-5 3-9 7-11Z"/></svg></div><span>Rice</span><b>10</b><em></em></div><div class="shelf sugar"><div class="units"><svg class="unit" style="--i:0" viewBox="0 0 24 24"><path d="M8 3h8l-2 4c4 2 7 6 7 11 0 3-2 4-4 4H7c-2 0-4-1-4-4 0-5 3-9 7-11Z"/></svg><svg class="unit" style="--i:1" viewBox="0 0 24 24"><path d="M8 3h8l-2 4c4 2 7 6 7 11 0 3-2 4-4 4H7c-2 0-4-1-4-4 0-5 3-9 7-11Z"/></svg><svg class="unit" style="--i:2" viewBox="0 0 24 24"><path d="M8 3h8l-2 4c4 2 7 6 7 11 0 3-2 4-4 4H7c-2 0-4-1-4-4 0-5 3-9 7-11Z"/></svg><svg class="unit" style="--i:3" viewBox="0 0 24 24"><path d="M8 3h8l-2 4c4 2 7 6 7 11 0 3-2 4-4 4H7c-2 0-4-1-4-4 0-5 3-9 7-11Z"/></svg><svg class="unit" style="--i:0" viewBox="0 0 24 24"><path d="M8 3h8l-2 4c4 2 7 6 7 11 0 3-2 4-4 4H7c-2 0-4-1-4-4 0-5 3-9 7-11Z"/></svg><svg class="unit" style="--i:1" viewBox="0 0 24 24"><path d="M8 3h8l-2 4c4 2 7 6 7 11 0 3-2 4-4 4H7c-2 0-4-1-4-4 0-5 3-9 7-11Z"/></svg><svg class="unit" style="--i:2" viewBox="0 0 24 24"><path d="M8 3h8l-2 4c4 2 7 6 7 11 0 3-2 4-4 4H7c-2 0-4-1-4-4 0-5 3-9 7-11Z"/></svg><svg class="unit" style="--i:3" viewBox="0 0 24 24"><path d="M8 3h8l-2 4c4 2 7 6 7 11 0 3-2 4-4 4H7c-2 0-4-1-4-4 0-5 3-9 7-11Z"/></svg><svg class="unit out" style="--i:0" viewBox="0 0 24 24"><path d="M8 3h8l-2 4c4 2 7 6 7 11 0 3-2 4-4 4H7c-2 0-4-1-4-4 0-5 3-9 7-11Z"/></svg><svg class="unit out" style="--i:1" viewBox="0 0 24 24"><path d="M8 3h8l-2 4c4 2 7 6 7 11 0 3-2 4-4 4H7c-2 0-4-1-4-4 0-5 3-9 7-11Z"/></svg><svg class="unit out" style="--i:2" viewBox="0 0 24 24"><path d="M8 3h8l-2 4c4 2 7 6 7 11 0 3-2 4-4 4H7c-2 0-4-1-4-4 0-5 3-9 7-11Z"/></svg><svg class="unit out" style="--i:3" viewBox="0 0 24 24"><path d="M8 3h8l-2 4c4 2 7 6 7 11 0 3-2 4-4 4H7c-2 0-4-1-4-4 0-5 3-9 7-11Z"/></svg></div><span>Sugar</span><b>8</b><em></em></div><div class="shelf oil"><div class="units"><svg class="unit" style="--i:0" viewBox="0 0 24 24"><path d="M10 2h4v4c2 1 3 3 3 5v9c0 1-1 2-2 2H9c-1 0-2-1-2-2v-9c0-2 1-4 3-5Z"/></svg><svg class="unit" style="--i:1" viewBox="0 0 24 24"><path d="M10 2h4v4c2 1 3 3 3 5v9c0 1-1 2-2 2H9c-1 0-2-1-2-2v-9c0-2 1-4 3-5Z"/></svg><svg class="unit" style="--i:2" viewBox="0 0 24 24"><path d="M10 2h4v4c2 1 3 3 3 5v9c0 1-1 2-2 2H9c-1 0-2-1-2-2v-9c0-2 1-4 3-5Z"/></svg><svg class="unit" style="--i:3" viewBox="0 0 24 24"><path d="M10 2h4v4c2 1 3 3 3 5v9c0 1-1 2-2 2H9c-1 0-2-1-2-2v-9c0-2 1-4 3-5Z"/></svg><svg class="unit" style="--i:0" viewBox="0 0 24 24"><path d="M10 2h4v4c2 1 3 3 3 5v9c0 1-1 2-2 2H9c-1 0-2-1-2-2v-9c0-2 1-4 3-5Z"/></svg><svg class="unit out" style="--i:1" viewBox="0 0 24 24"><path d="M10 2h4v4c2 1 3 3 3 5v9c0 1-1 2-2 2H9c-1 0-2-1-2-2v-9c0-2 1-4 3-5Z"/></svg><svg class="unit out" style="--i:2" viewBox="0 0 24 24"><path d="M10 2h4v4c2 1 3 3 3 5v9c0 1-1 2-2 2H9c-1 0-2-1-2-2v-9c0-2 1-4 3-5Z"/></svg><svg class="unit out" style="--i:3" viewBox="0 0 24 24"><path d="M10 2h4v4c2 1 3 3 3 5v9c0 1-1 2-2 2H9c-1 0-2-1-2-2v-9c0-2 1-4 3-5Z"/></svg><svg class="unit out" style="--i:0" viewBox="0 0 24 24"><path d="M10 2h4v4c2 1 3 3 3 5v9c0 1-1 2-2 2H9c-1 0-2-1-2-2v-9c0-2 1-4 3-5Z"/></svg><svg class="unit out" style="--i:1" viewBox="0 0 24 24"><path d="M10 2h4v4c2 1 3 3 3 5v9c0 1-1 2-2 2H9c-1 0-2-1-2-2v-9c0-2 1-4 3-5Z"/></svg><svg class="unit out" style="--i:2" viewBox="0 0 24 24"><path d="M10 2h4v4c2 1 3 3 3 5v9c0 1-1 2-2 2H9c-1 0-2-1-2-2v-9c0-2 1-4 3-5Z"/></svg><svg class="unit out" style="--i:3" viewBox="0 0 24 24"><path d="M10 2h4v4c2 1 3 3 3 5v9c0 1-1 2-2 2H9c-1 0-2-1-2-2v-9c0-2 1-4 3-5Z"/></svg></div><span>Mustard oil</span><b>5</b><em></em></div></div></div></div></div></article>
 <article class="tile reveal"><h3>Supplier bills, read for you</h3><p>Photograph it, check it, and stock goes up.</p><div class="art"><div class="sheet"><div class="paper"><div class="scan"></div><div class="kv"><span>Basmati rice</span><span>25 · 132</span></div><div class="kv"><span>Sugar</span><span>50 · 96</span></div><div class="kv"><span>Lentils</span><span>10 · 160</span></div></div></div></div></article>
 <article class="tile reveal"><h3>Reports you can read</h3><p>Sales and profit by day, week, month and year.</p><div class="art"><div class="sheet"><span class="sum">Rs 48,200</span><svg class="chart" viewBox="0 0 280 100" preserveAspectRatio="none" aria-label="Sales through a week"><rect style="--i:0" x="8" y="62" width="24" height="38" rx="4"/><rect style="--i:1" x="48" y="45" width="24" height="55" rx="4"/><rect style="--i:2" x="88" y="54" width="24" height="46" rx="4"/><rect style="--i:3" x="128" y="30" width="24" height="70" rx="4"/><rect style="--i:4" x="168" y="38" width="24" height="62" rx="4"/><rect style="--i:5" x="208" y="12" width="24" height="88" rx="4"/><rect style="--i:6" x="248" y="4" width="24" height="96" rx="4"/><polyline points="20,58 60,41 100,50 140,26 180,34 220,8 260,3"/></svg><div class="days"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div></div></div></article>
-<article class="tile reveal"><h3>Credit, without the notebook</h3><p>See who owes you and send a reminder.</p><div class="art"><div class="sheet"><div class="due"><span style="--i:0">Customer A</span><b style="--i:1">Rs 1,240</b><em style="--i:2">is due</em></div></div></div></article>
+<article class="tile reveal"><h3>Credit, without the notebook</h3><p>See who owes you and send a reminder.</p><div class="art"><div class="sheet"><div class="credit"><div class="who"><p style="--i:0"><i>A</i><span>Customer A</span><b>Rs 1,240</b></p><p style="--i:1"><i>B</i><span>Customer B</span><b>Rs 380</b></p><p style="--i:2"><i>C</i><span>Customer C</span><b>Rs 910</b></p></div><div class="due"><span style="--i:0">Customer A</span><b style="--i:1">Rs 1,240</b><em style="--i:2">is due</em></div></div></div></div></article>
 </div></div></section>
 
 <section id="faq"><div class="wrap faq"><h2 class="reveal"><b>Questions</b> <span>shopkeepers ask.</span></h2><div class="reveal">
@@ -310,11 +327,43 @@ async function payment() {
 }
 [steps, choices].forEach((group) => group.forEach((el, i) => el.addEventListener('click', () => { turn = i; picked++; })));
 
+// Stock: a saved bill takes goods off the shelf and a supplier bill puts them back.
+const moves = [[0, -3, 'Bill saved: 3 rice sold'], [1, -2, 'Bill saved: 2 sugar sold'], [2, -3, 'Bill saved: 3 oil sold'], [2, 6, 'Supplier bill: 6 oil in'], [0, 3, 'Supplier bill: 3 rice in'], [1, 2, 'Supplier bill: 2 sugar in'], [2, -3, 'Bill saved: 3 oil sold']];
+async function stockScene(tile) {
+  const shelves = all('.shelf', tile), chip = tile.querySelector('.move');
+  for (const [n, change, text] of moves) {
+    const shelf = shelves[n], count = shelf.querySelector('b'), mark = shelf.querySelector('em');
+    const to = Number(count.textContent) + change;
+    chip.className = 'move'; mark.className = ''; void chip.offsetWidth;
+    chip.textContent = text; chip.classList.add(change < 0 ? 'sale' : 'buy');
+    mark.textContent = (change < 0 ? '−' : '+') + Math.abs(change); mark.className = change < 0 ? 'sale' : 'buy';
+    await sleep(300);
+    all('.unit', shelf).forEach((unit, i) => unit.classList.toggle('out', i >= to));
+    count.textContent = to;
+    shelf.classList.toggle('low', to <= 2);
+    await sleep(to <= 2 ? 2200 : 1400);
+  }
+}
+
+// Credit: the people who owe show up first, then one of them with the amount due.
+async function creditScene(card) {
+  const rows = all('.who p', card);
+  card.className = 'credit'; rows.forEach((r) => r.classList.remove('pick')); void card.offsetWidth;
+  card.classList.add('listing');
+  await sleep(2200);
+  rows[0].classList.add('pick');
+  await sleep(800);
+  card.className = 'credit owing';
+  await sleep(3200);
+}
+
 // Feature cards: lines pop in, then a scan passes and ticks them.
 all('.tile').forEach((tile) => {
   const sheet = tile.querySelector('.sheet');
-  all('.kv,.msg,.due>*', sheet).forEach((el, i) => el.style.setProperty('--i', i));
-  if (still) return tile.classList.add('live');
+  all('.kv,.msg', sheet).forEach((el, i) => el.style.setProperty('--i', i));
+  if (still) { sheet.querySelector('.credit')?.classList.add('owing'); return tile.classList.add('live'); }
+  if (sheet.querySelector('.stock')) return loop(tile, () => stockScene(tile));
+  if (sheet.querySelector('.credit')) return loop(tile, () => creditScene(tile.querySelector('.credit')));
   const scans = !!sheet.querySelector('.scan');
   loop(tile, async () => {
     tile.classList.remove('live'); sheet.className = 'sheet'; void sheet.offsetWidth;
@@ -370,10 +419,10 @@ void main(){
 }
 </script>
 <footer id="contact"><div class="slab"><div class="cols">
-<div><h4>Explore</h4><ul><li><a href="#home">Home</a></li><li><a href="#talk-section">Voice</a></li><li><a href="#pay">Payments</a></li><li><a href="#features">Features</a></li><li><a href="#faq">Questions</a></li><li><a href="privacy.html">Privacy</a></li></ul></div>
-<div><h4>Contact</h4><ul><li><a href="mailto:thegaslessninja@gmail.com">thegaslessninja@gmail.com</a></li><li>Buddhanagar, Kathmandu</li><li><a href="https://github.com/rahulshah63/easyinvoice-site/issues">Report a problem →</a></li></ul></div>
-<div><div class="word">easyInvoice</div><p>Voice billing for small shops. Say the bill in Nepali, English or both, and keep your stock, purchases and credit on your own phone.</p></div>
-</div><div class="mark"><svg class="glyph" viewBox="0 0 76 76" aria-hidden="true"><rect width="76" height="76" rx="19"/><path d="M23 20H53"/><path d="M23 38H46"/><path d="M23 56H53"/><circle cx="60" cy="38" r="4.4"/></svg><div><b>easyInvoice</b><span>Voice billing</span></div></div></div></footer>
+<div><div class="mark"><svg class="glyph" viewBox="0 0 76 76" aria-hidden="true"><rect width="76" height="76" rx="19"/><path d="M23 20H53"/><path d="M23 38H46"/><path d="M23 56H53"/><circle cx="60" cy="38" r="4.4"/></svg><b>easyInvoice</b></div><p>Voice billing for small shops. Say the bill in Nepali, English or both.</p></div>
+<div><h4>Explore</h4><ul class="two"><li><a href="#home">Home</a></li><li><a href="#talk-section">Voice</a></li><li><a href="#pay">Payments</a></li><li><a href="#features">Features</a></li><li><a href="#faq">Questions</a></li><li><a href="privacy.html">Privacy</a></li></ul></div>
+<div><h4>Contact</h4><ul class="reach"><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg><a href="mailto:thegaslessninja@gmail.com">thegaslessninja@gmail.com</a></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.200 7-11.500a7 7 0 1 0-14 0C5 14.800 12 21 12 21Z"/><circle cx="12" cy="9.500" r="2.500"/></svg>Buddhanagar, Kathmandu</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 5h12l-2 4 2 4H5"/></svg><a href="https://github.com/rahulshah63/easyinvoice-site/issues">Report a problem</a></li></ul></div>
+</div><div class="fine">© 2026 easyInvoice</div></div></footer>
 <script>
 const menu = document.querySelector('.menu');
 document.addEventListener('click', (e) => { if (menu.open && (!menu.contains(e.target) || e.target.closest('.panel a'))) menu.open = false; });
