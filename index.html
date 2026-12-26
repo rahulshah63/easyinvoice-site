@@ -123,6 +123,15 @@ h2{font-size:clamp(26px,3vw,36px);font-weight:300;letter-spacing:-.022em;line-he
 .read{display:flex;flex-direction:column;justify-content:center;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:4px 14px;opacity:0;transform:translateY(20px)}
 .done .photo{opacity:0;transform:scale(.6) translateY(-30px)}.done .read{opacity:1;transform:none}.done .read .kv{animation:pop .45s calc(var(--i)*.25s) cubic-bezier(.3,1.5,.5,1) both}
 .note{min-height:20px;text-align:center;font-size:13px;font-weight:600;padding-top:6px}.note.up{animation:up .45s both}@keyframes up{from{opacity:0;transform:translateY(12px)}}
+.inv{height:100%;display:flex;flex-direction:column}.doc_{position:relative;flex:1;background:#fff;color:#1a1a1f;border-radius:8px 8px 0 0;box-shadow:0 8px 22px -10px rgba(0,0,0,.4);padding:10px 16px;font-size:12.5px;transition:transform .55s cubic-bezier(.6,-.3,.7,1),opacity .55s}
+.doc_ .head{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid #635bff;padding-bottom:6px}.doc_ .head span{font-size:10.5px;letter-spacing:.1em;color:#635bff;font-weight:700}
+.row_{display:grid;grid-template-columns:1fr 60px 50px;text-align:right;padding:5px 0;border-bottom:1px solid #eee}.row_ span:first-child{text-align:left}
+.tot{display:flex;justify-content:space-between;align-items:baseline;padding-top:7px}.tot b{font-size:19px;color:#533afd}
+.doc_ em{position:absolute;right:120px;bottom:12px;font-style:normal;font-weight:800;letter-spacing:.14em;color:#0e7c55;border:2.5px solid #0e7c55;border-radius:6px;padding:1px 8px;opacity:0;transform:rotate(-10deg)}
+.inv.paid em{opacity:1}
+.writing .row_{animation:line_ .4s calc(var(--i)*.45s + .2s) both}.writing .tot{animation:line_ .4s 1.6s both}@keyframes line_{from{opacity:0;transform:translateX(-18px)}}
+.writing.paid em{animation:stamp .4s cubic-bezier(.3,1.8,.5,1) both}@keyframes stamp{from{opacity:0;transform:rotate(-10deg) scale(2.4)}}
+.sent .doc_{transform:translate(60%,-60%) scale(.25) rotate(8deg);opacity:0}
 .due{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}.due span{color:var(--dim)}.due b{font-size:40px;font-weight:500;color:var(--brand);letter-spacing:-.02em}.due em{font-style:normal;font-size:18px}
 .js .tile:not(.live) .chart{opacity:0}
 .faq{display:grid;grid-template-columns:1fr 1.3fr;gap:48px}details.q{border-top:1px solid var(--line);overflow:hidden}.q summary{cursor:pointer;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:22px 0}.q summary::-webkit-details-marker{display:none}.q summary:after{content:"+";color:var(--brand);font-size:22px;line-height:1;transition:transform .35s cubic-bezier(.2,.8,.2,1)}.q.open summary:after{transform:rotate(45deg)}.q p{color:var(--dim);margin:0;padding:0 0 22px}
@@ -164,7 +173,7 @@ h2{font-size:clamp(26px,3vw,36px);font-weight:300;letter-spacing:-.022em;line-he
 <section id="features"><div class="wrap">
 <h2 class="reveal"><b>One phone runs the counter.</b> <span>No computer and no account. After the speech model downloads once, billing works without internet.</span></h2>
 <div class="grid">
-<article class="tile reveal w"><h3>Your price list becomes your items</h3><p>Photograph it, say it or type it.</p><div class="art"><div class="sheet"><div class="scan"></div><div class="kv"><span>Rice, 1 kg</span><span>150</span></div><div class="kv"><span>Sugar, 1 kg</span><span>110</span></div><div class="kv"><span>Mustard oil, 1 L</span><span>310</span></div><div class="kv"><span>Noodles, packet</span><span>25</span></div></div></div></article>
+<article class="tile reveal w"><h3>Invoices ready to share</h3><p>Share each bill as a PDF, or print it.</p><div class="art"><div class="sheet"><div class="inv made paid"><div class="doc_"><div class="head"><b>Your shop</b><span>INVOICE #000012</span></div><div class="row_" style="--i:0"><span>Rice</span><span>20 kg</span><span>3,000</span></div><div class="row_" style="--i:1"><span>Sugar</span><span>2 kg</span><span>220</span></div><div class="row_" style="--i:2"><span>Mustard oil</span><span>1 L</span><span>310</span></div><div class="tot"><span>Total</span><b>Rs 3,530</b></div><em>PAID</em></div><div class="note"></div></div></div></div></article>
 <article class="tile reveal w"><h3>Stock that keeps count</h3><p>Every bill and purchase updates it.</p><div class="art"><div class="sheet"><div class="stock"><div class="item"><div class="name"><span>Rice</span><span><b>80</b> kg</span></div><div class="meter"><i style="--w:80%"></i></div></div><div class="item"><div class="name"><span>Sugar</span><span><b>34</b> kg</span></div><div class="meter"><i style="--w:34%"></i></div></div><div class="item"><div class="name"><span>Mustard oil</span><span><b>12</b> L</span></div><div class="meter"><i style="--w:12%"></i></div></div><div class="move"></div></div></div></div></article>
 <article class="tile reveal"><h3>Supplier bills, read for you</h3><p>Photograph it, check it, and stock goes up.</p><div class="art"><div class="sheet"><div class="ocr done"><div class="stage2"><div class="photo"><u></u><u></u><u></u><u></u><b>Supplier bill</b><p style="--i:0"><span>Basmati rice</span><span>25</span><span>132</span></p><p style="--i:1"><span>Sugar</span><span>50</span><span>96</span></p><p style="--i:2"><span>Lentils</span><span>10</span><span>160</span></p><div class="beam"></div><div class="flash"></div></div><div class="read"><div class="kv" style="--i:0"><span>Basmati rice</span><span>25 · 132 ✓</span></div><div class="kv" style="--i:1"><span>Sugar</span><span>50 · 96 ✓</span></div><div class="kv" style="--i:2"><span>Lentils</span><span>10 · 160 ✓</span></div></div></div><div class="note">3 items added to stock</div></div></div></div></article>
 <article class="tile reveal"><h3>Reports you can read</h3><p>Sales and profit by day, week, month and year.</p><div class="art"><div class="sheet"><div class="reports"><div class="view barview"><span class="sum">Rs 48,200</span><svg class="chart" viewBox="0 0 280 100" preserveAspectRatio="none" aria-label="Sales through a week"><rect style="--i:0" x="8" y="62" width="24" height="38" rx="4"/><rect style="--i:1" x="48" y="45" width="24" height="55" rx="4"/><rect style="--i:2" x="88" y="54" width="24" height="46" rx="4"/><rect style="--i:3" x="128" y="30" width="24" height="70" rx="4"/><rect style="--i:4" x="168" y="38" width="24" height="62" rx="4"/><rect style="--i:5" x="208" y="12" width="24" height="88" rx="4"/><rect style="--i:6" x="248" y="4" width="24" height="96" rx="4"/><polyline points="20,58 60,41 100,50 140,26 180,34 220,8 260,3"/></svg><div class="days"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div></div><div class="view pieview"><span class="sum">Paid by</span><div class="pierow"><svg class="pie" viewBox="0 0 100 100" role="img" aria-label="Cash 55%, digital 30%, credit 15%"><circle style="--i:0;--v:55" r="25" cx="50" cy="50" pathLength="100" stroke="#635bff" stroke-dasharray="55 100" stroke-dashoffset="0"/><circle style="--i:1;--v:30" r="25" cx="50" cy="50" pathLength="100" stroke="#0e9f6e" stroke-dasharray="30 100" stroke-dashoffset="-55"/><circle style="--i:2;--v:15" r="25" cx="50" cy="50" pathLength="100" stroke="#f08c3a" stroke-dasharray="15 100" stroke-dashoffset="-85"/></svg><ul><li style="--i:0"><i style="background:#635bff"></i>Cash<b>55%</b></li><li style="--i:1"><i style="background:#0e9f6e"></i>Digital<b>30%</b></li><li style="--i:2"><i style="background:#f08c3a"></i>Credit<b>15%</b></li></ul></div></div></div></div></div></article>
@@ -384,12 +393,26 @@ async function reportScene(tile, card) {
   await sleep(3600);
 }
 
+// Invoice: written line by line, stamped paid, then sent.
+async function invoiceScene(card) {
+  const note = card.querySelector('.note');
+  const say = (text) => { note.className = 'note'; void note.offsetWidth; note.textContent = text; note.className = 'note up'; };
+  card.className = 'inv'; void card.offsetWidth;
+  card.classList.add('writing'); say('Invoice made from the bill');
+  await sleep(2400);
+  card.classList.add('paid'); say('Marked paid');
+  await sleep(1500);
+  card.classList.add('sent'); say('Shared as a PDF');
+  await sleep(2000);
+}
+
 // Feature cards: lines pop in, then a scan passes and ticks them.
 all('.tile').forEach((tile) => {
   const sheet = tile.querySelector('.sheet');
   all('.kv,.msg', sheet).forEach((el, i) => el.style.setProperty('--i', i));
   if (still) { sheet.querySelector('.credit')?.classList.add('owing'); return tile.classList.add('live'); }
   if (sheet.querySelector('.stock')) return loop(tile, () => stockScene(tile));
+  if (sheet.querySelector('.inv')) return loop(tile, () => invoiceScene(sheet.querySelector('.inv')));
   if (sheet.querySelector('.ocr')) return loop(tile, () => ocrScene(sheet.querySelector('.ocr')));
   if (sheet.querySelector('.reports')) return loop(tile, () => reportScene(tile, sheet.querySelector('.reports')));
   if (sheet.querySelector('.credit')) return loop(tile, () => creditScene(tile.querySelector('.credit')));
