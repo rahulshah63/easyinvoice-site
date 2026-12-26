@@ -13,46 +13,65 @@
 <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
-<header id="top"><div class="wrap"><a class="brand" href="./"><img src="icon.png" alt="">EasyInvoice</a>
-<nav><a href="./#features">Features</a><a href="./#how">How it works</a><a href="./#faq">Questions</a><a href="privacy.html">Privacy</a></nav>
-<a class="btn" href="https://github.com/rahulshah63/easyinvoice-site/issues">Contact us <i>›</i></a></div></header>
+<header><div class="bar"><a class="brand" href="./" aria-label="easyInvoice home"><svg class="glyph" viewBox="0 0 76 76" aria-hidden="true"><rect width="76" height="76" rx="19"/><path d="M23 20H53"/><path d="M23 38H46"/><path d="M23 56H53"/><circle cx="60" cy="38" r="4.4"/></svg><span class="name-word" aria-hidden="true"><i style="--n:0">e</i><i style="--n:1">a</i><i style="--n:2">s</i><i style="--n:3">y</i><i style="--n:4">I</i><i style="--n:5">n</i><i style="--n:6">v</i><i style="--n:7">o</i><i style="--n:8">i</i><i style="--n:9">c</i><i style="--n:10">e</i></span></a>
+<details class="menu"><summary>Menu</summary><div class="panel"><a href="./#home">Home</a><a href="./#talk-section">Voice</a><a href="./#pay">Payments</a><a href="./#features">Features</a><a href="./#faq">Questions</a><a href="./#contact">Contact</a><a href="privacy.html">Privacy</a></div></details></div></header>
 <main>
-<div class="hero"><canvas id="wave" aria-hidden="true"></canvas><div class="wrap">
-<div class="ticker">Coming soon to Android <span>· नेपालीमा पनि</span></div>
+<div class="hero" id="home"><canvas id="wave" aria-hidden="true"></canvas><div class="wrap">
 <h1><b>Say the bill. It’s written.</b> <span>Speak in Nepali, English or both, and EasyInvoice makes the invoice, updates your stock and remembers who owes you.</span></h1>
-<div class="row"><a class="btn" href="#features">See what it does <i>›</i></a><a class="btn ghost" href="#how">How it works</a></div>
+<div class="row"><a class="btn" href="#talk-section">Watch it listen <i>›</i></a><a class="btn ghost" href="#features">All features</a></div>
 <div class="demo" aria-label="An example bill being made by voice">
-<div class="phone" id="phone"><h4>New bill</h4><div class="card"><div class="line h"><span>Item</span><span>Qty</span><span>Amount</span></div><div class="rows" id="rows"></div><div class="total"><span>Total</span><b id="total">Rs 0</b></div></div>
+<div class="phone" id="phone"><h4>New bill</h4><div class="card"><div class="line h"><span>Item</span><span>Qty</span><span>Amount</span></div><div class="rows" id="rows"><div class="line"><span>Rice</span><span>20 kg</span><span>3,000</span></div><div class="line"><span>Sugar</span><span>2 kg</span><span>220</span></div><div class="line"><span>Mustard oil</span><span>1 L</span><span>310</span></div></div><div class="total"><span>Total</span><b id="total">Rs 3,530</b></div></div>
 <div class="voice"><span class="mic"><i></i><i></i><i></i><i></i></span><span class="said" id="said">Tap and say the bill</span></div>
 <div class="pay"><span class="on">Cash</span><span>Digital</span><span>Credit</span></div><div class="save" id="save">Save bill</div></div>
-<div class="receipt" id="receipt"><h3>Invoice</h3><small>Your shop · Cash</small><div class="line h"><span>Item</span><span>Qty</span><span>Amount</span></div><div id="paper"></div><div class="total"><span>Total</span><b id="ptotal">Rs 0</b></div></div>
+<div class="receipt" id="receipt"><h3>Invoice</h3><small>Your shop · Cash</small><div class="line h"><span>Item</span><span>Qty</span><span>Amount</span></div><div id="paper"><div class="line"><span>Rice</span><span>20 kg</span><span>3,000</span></div><div class="line"><span>Sugar</span><span>2 kg</span><span>220</span></div><div class="line"><span>Mustard oil</span><span>1 L</span><span>310</span></div></div><div class="total"><span>Total</span><b id="ptotal">Rs 3,530</b></div></div>
 </div></div></div>
+
+<section id="talk-section" class="dark"><div class="wrap">
+<h2 class="reveal"><b>Talk the way you talk.</b> <span>Words appear as you say them, then become amount, unit and item.</span></h2>
+<div class="talk reveal" id="talk"><div class="eq" aria-hidden="true"><i style="--h:18px"></i><i style="--h:30px"></i><i style="--h:46px"></i><i style="--h:26px"></i><i style="--h:62px"></i><i style="--h:40px"></i><i style="--h:74px"></i><i style="--h:52px"></i><i style="--h:34px"></i><i style="--h:66px"></i><i style="--h:44px"></i><i style="--h:78px"></i><i style="--h:38px"></i><i style="--h:56px"></i><i style="--h:28px"></i><i style="--h:48px"></i><i style="--h:22px"></i><i style="--h:36px"></i><i style="--h:16px"></i></div><div class="words" id="words">बीस किलो चामल</div>
+<div class="chips" id="chips"><span><small>amount</small>20</span><span><small>unit</small>kg</span><span><small>item</small>Rice</span></div></div>
+</div></section>
+
+<section id="pay"><div class="wrap">
+<h2 class="reveal"><b>Paid and saved.</b> <span>Cash, digital or credit, on the same screen as the bill.</span></h2>
+<div class="flow reveal"><ol id="steps">
+<li class="on"><b>Choose how they pay</b>One tap between cash, digital and credit.</li>
+<li><b>Show your QR</b>For digital payments, your own payment QR appears. Check your bank or wallet that the money arrived.</li>
+<li><b>Save the bill</b>Stock goes down and the bill joins today’s sales.</li></ol>
+<div class="stage" id="stage" aria-hidden="true">
+<div class="pane on"><div class="amount">Rs 3,530</div><div class="choice"><span class="on">Cash</span><span>Digital</span><span>Credit</span></div></div>
+<div class="pane"><div id="qr"></div><div class="amount">Rs 3,530</div><small>Sample pattern · your QR appears here</small></div>
+<div class="pane"><div class="tick">✓</div><b>Bill saved</b><div class="list"><div class="kv"><span>Bill 12 · digital</span><span>Rs 3,530</span></div><div class="kv"><span>Bill 11 · cash</span><span>Rs 420</span></div><div class="kv"><span>Rice left in stock</span><span>60 kg</span></div></div></div>
+</div></div></div></section>
 
 <section id="features"><div class="wrap">
 <h2 class="reveal"><b>One phone runs the counter.</b> <span>No computer and no account. After the speech model downloads once, billing works without internet.</span></h2>
 <div class="grid">
 <article class="tile reveal w"><h3>Your price list becomes your items</h3><p>Photograph it, say it or type it.</p><div class="art"><div class="sheet"><div class="scan"></div><div class="kv"><span>Rice, 1 kg</span><span>150</span></div><div class="kv"><span>Sugar, 1 kg</span><span>110</span></div><div class="kv"><span>Mustard oil, 1 L</span><span>310</span></div><div class="kv"><span>Noodles, packet</span><span>25</span></div></div></div></article>
-<article class="tile reveal w"><h3>Stock that keeps count</h3><p>Every bill and purchase updates it.</p><div class="art"><div class="sheet"><div class="kv" style="border:0;padding:0"><span>Rice</span><span>80 kg</span></div><div class="meter"><i style="--w:82%"></i></div><div class="kv" style="border:0;padding:0"><span>Sugar</span><span>34 kg</span></div><div class="meter"><i style="--w:48%"></i></div><div class="kv" style="border:0;padding:0"><span>Mustard oil</span><span>4 L</span></div><div class="meter low"><i style="--w:12%"></i></div></div></div></article>
-<article class="tile reveal"><h3>Supplier bills, read for you</h3><p>Read column by column, for you to check.</p><div class="art"><div class="sheet"><div class="scan"></div><div class="kv"><span>Particulars</span><span>Qty · Rate</span></div><div class="kv"><span>Basmati rice</span><span>25 · 132</span></div><div class="kv"><span>Sugar</span><span>50 · 96</span></div></div></div></article>
+<article class="tile reveal w"><h3>Stock that keeps count</h3><p>Every bill and purchase updates it.</p><div class="art"><div class="sheet"><div class="name"><span>Rice</span><span>80 kg</span></div><div class="meter"><i style="--w:82%"></i></div><div class="name"><span>Sugar</span><span>34 kg</span></div><div class="meter"><i style="--w:48%"></i></div><div class="name"><span>Mustard oil</span><span>4 L</span></div><div class="meter low"><i style="--w:12%"></i></div></div></div></article>
+<article class="tile reveal"><h3>Supplier bills, read for you</h3><p>Read column by column, for you to check.</p><div class="art"><div class="sheet"><div class="scan"></div><div class="kv"><span>Basmati rice</span><span>25 · 132</span></div><div class="kv"><span>Sugar</span><span>50 · 96</span></div><div class="kv"><span>Lentils</span><span>10 · 160</span></div></div></div></article>
 <article class="tile reveal"><h3>Reports you can read</h3><p>Sales and profit by day, week, month and year.</p><div class="art"><div class="sheet"><div class="bars"><i style="--h:34%"></i><i style="--h:52%"></i><i style="--h:41%"></i><i style="--h:66%"></i><i style="--h:58%"></i><i style="--h:74%"></i><i style="--h:49%"></i><i style="--h:82%"></i><i style="--h:70%"></i><i style="--h:95%"></i></div></div></div></article>
-<article class="tile reveal"><h3>Credit, without the notebook</h3><p>See who owes you and send a reminder.</p><div class="art"><div class="sheet"><div class="kv"><span>Customer A</span><span>Rs 1,240</span></div><span class="bubble">Namaste, Rs 1,240 is due.</span></div></div></article>
+<article class="tile reveal"><h3>Credit, without the notebook</h3><p>See who owes you and send a reminder.</p><div class="art"><div class="sheet"><div class="kv"><span>Customer A</span><span>Rs 1,240</span></div><div class="kv"><span>Customer B</span><span>Rs 380</span></div><span class="msg">Namaste, Rs 1,240 is due.</span></div></div></article>
 </div></div></section>
 
-<section id="how" class="how"><div class="wrap"><h2 class="reveal"><b>Three steps,</b> <span>while the customer is still at the counter.</span></h2>
-<div class="steps reveal">
-<div class="step"><h3>Say the items</h3><p>Names and amounts, the way you would tell a helper.</p></div>
-<div class="step"><h3>Check the bill</h3><p>Tap a line to fix it, or speak again to add or remove.</p></div>
-<div class="step"><h3>Take payment</h3><p>Cash, digital or credit. Share or print the invoice with your payment QR.</p></div></div></div></section>
-
 <section id="faq"><div class="wrap faq"><h2 class="reveal"><b>Questions</b> <span>shopkeepers ask.</span></h2><div class="reveal">
-<details><summary>Does it work offline?</summary><p>Yes. Download the speech model once, then billing works without internet.</p></details>
-<details><summary>Which languages does it understand?</summary><p>Nepali, English and a mix of the two. It can mishear, so check each bill before saving.</p></details>
-<details><summary>Where is my data?</summary><p>On your phone. There is no account. See the <a href="privacy.html">privacy policy</a>.</p></details>
-<details><summary>Is there an online mode?</summary><p>Optional. With your own OpenAI key, speech is heard online when there is internet, up to a monthly limit you set.</p></details>
-<details><summary>Can I use it now?</summary><p>The Android version is on its way to Google Play.</p></details>
+<details class="q"><summary>Does it work offline?</summary><p>Yes. Download the speech model once, then billing works without internet.</p></details>
+<details class="q"><summary>Which languages does it understand?</summary><p>Nepali, English and a mix of the two. It can mishear, so check each bill before saving.</p></details>
+<details class="q"><summary>Where is my data?</summary><p>On your phone. There is no account. See the <a href="privacy.html">privacy policy</a>.</p></details>
+<details class="q"><summary>Is there an online mode?</summary><p>Optional. With your own OpenAI key, speech is heard online when there is internet, up to a monthly limit you set.</p></details>
+<details class="q"><summary>Does it check that a digital payment arrived?</summary><p>No. It shows your payment QR. Confirm the money in your bank or wallet before you save.</p></details>
 </div></div></section>
 </main>
 <script src="home.js"></script>
-<footer><div class="wrap"><div>EasyInvoice · Voice billing for small shops</div><div><a href="privacy.html">Privacy policy</a><a href="https://github.com/rahulshah63/easyinvoice-site/issues">Support</a></div></div></footer>
+<footer id="contact"><div class="slab"><div class="cols">
+<div><h4>Explore</h4><ul><li><a href="./#home">Home</a></li><li><a href="./#talk-section">Voice</a></li><li><a href="./#pay">Payments</a></li><li><a href="./#features">Features</a></li><li><a href="./#faq">Questions</a></li><li><a href="./#contact">Contact</a></li><li><a href="privacy.html">Privacy</a></li></ul></div>
+<div><h4>Contact</h4><ul><li>🥷 <a href="mailto:thegaslessninja@gmail.com">thegaslessninja@gmail.com</a></li><li>Buddhanagar, Kathmandu</li><li><a href="https://github.com/rahulshah63/easyinvoice-site/issues">Report a problem →</a></li></ul></div>
+<div><div class="word">easyInvoice</div><p>Voice billing for small shops. Say the bill in Nepali, English or both, and keep your stock, purchases and credit on your own phone.</p></div>
+</div><div class="mark"><svg class="glyph" viewBox="0 0 76 76" aria-hidden="true"><rect width="76" height="76" rx="19"/><path d="M23 20H53"/><path d="M23 38H46"/><path d="M23 56H53"/><circle cx="60" cy="38" r="4.4"/></svg><div><b>easyInvoice</b><span>Voice billing</span></div></div></div></footer>
+<script>
+const menu = document.querySelector('.menu');
+document.addEventListener('click', (e) => { if (menu.open && (!menu.contains(e.target) || e.target.closest('.panel a'))) menu.open = false; });
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') menu.open = false; });
+</script>
 </body>
 </html>
